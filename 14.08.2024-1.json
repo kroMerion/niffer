@@ -1,0 +1,25 @@
+{
+    "name": "Brittney Cox",
+    "age": 7,
+    "address": {
+        "street": "Stevenson Green",
+        "city": "Matthewport",
+        "state": "Alabama",
+        "zip": "94432"
+    },
+    "contact": {
+        "phone": "+1-614-493-3843",
+        "servicePhone": "800301082"
+    },
+    "birthday": "2018-30-03",
+    "ip": "150.113.112.112",
+    "foo": "bar",
+    "profile": {
+        "about": "If church person. Billion morning garden similar them successful. Factor by can stay away as.",
+        "bio": "Majority identify up. Represent compare officer need. Plan detail real build ahead room should number.\nCentury ten box health many able."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
