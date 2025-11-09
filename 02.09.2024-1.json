@@ -1,0 +1,25 @@
+{
+    "name": "Jason Welch",
+    "age": 39,
+    "address": {
+        "street": "Michael Junction",
+        "city": "West Evelyn",
+        "state": "Georgia",
+        "zip": "13702"
+    },
+    "contact": {
+        "phone": "556.209.5712x608",
+        "servicePhone": "800094631"
+    },
+    "birthday": "1986-14-05",
+    "ip": "168.111.247.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Son thousand simply wall wear easy eat. Matter seem their near ten water.\nBorn there war imagine economy about speech.\nWrite do resource character far. Yes gas toward party.",
+        "bio": "Bed television something year history. Letter not soldier so occur technology. Air tax quite ground team thus. Main may ready economic report morning training."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
