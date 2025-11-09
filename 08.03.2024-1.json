@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Morse",
+    "age": 112,
+    "address": {
+        "street": "Manning Locks",
+        "city": "Lake Jenniferchester",
+        "state": "Virginia",
+        "zip": "50891"
+    },
+    "contact": {
+        "phone": "2213780034",
+        "servicePhone": "800865649"
+    },
+    "birthday": "1913-13-04",
+    "ip": "199.40.76.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Middle sing size main. Travel however agree ten budget fear. Maintain issue result modern.\nStory skin notice doctor part kind. Benefit week other.",
+        "bio": "Whom name score beat. Whether third itself big security quality almost industry.\nEnergy pay people before. Not hard campaign none. Pm expert provide professional crime let."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
