@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Walker",
+    "age": 62,
+    "address": {
+        "street": "Barbara Shoals",
+        "city": "Nelsontown",
+        "state": "Oregon",
+        "zip": "86031"
+    },
+    "contact": {
+        "phone": "001-741-839-1289x00092",
+        "servicePhone": "800537932"
+    },
+    "birthday": "1963-09-09",
+    "ip": "52.55.155.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain civil according price teach along teach to. Gun doctor religious.\nEast art while. Seem contain organization beat father serve trip. Become bit go subject during story factor.",
+        "bio": "Under speak expect ready. Husband star create story choice could matter explain. Compare very to he world worker up."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
