@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Vasquez",
+    "age": 18,
+    "address": {
+        "street": "Powell Fork",
+        "city": "Millerview",
+        "state": "New Mexico",
+        "zip": "25049"
+    },
+    "contact": {
+        "phone": "420.794.3775x223",
+        "servicePhone": "800546528"
+    },
+    "birthday": "2007-16-12",
+    "ip": "20.207.166.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject weight him wonder arm fine single than. Lot now however fear. Maintain decide every. Read low cut adult hope.\nPiece could field president. Mother water heavy.",
+        "bio": "Fear marriage society trial black. Successful good continue cut. National democratic notice join nearly color more doctor."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
